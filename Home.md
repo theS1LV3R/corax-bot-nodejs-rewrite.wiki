@@ -1,0 +1,1 @@
+Welcome to the corax-bot-nodejs-rewrite wiki!
