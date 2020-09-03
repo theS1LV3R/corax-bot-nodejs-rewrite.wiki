@@ -1,1 +1,3 @@
-Welcome to the corax-bot-nodejs-rewrite wiki!
+# Corax bot
+
+This bot is primarily made using TypeScript, Node.js, mongoose, and discord.js.
