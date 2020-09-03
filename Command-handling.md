@@ -1,0 +1,1 @@
+Commands are by default loaded from the [`app/commands/`](https://github.com/ent3r/corax-bot-nodejs-rewrite/tree/master/app/commands) directory using the [`loadCommands`](https://github.com/ent3r/corax-bot-nodejs-rewrite/blob/master/app/util.ts#L39) function. Just look at the example command file for an example of how to use the files
